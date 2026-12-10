@@ -1,0 +1,19 @@
+# scala-cli
+.scala-build/
+
+# bloop
+.bloop/
+
+# metals
+.metals/
+.bsp/
+metals.sbt
+project/.bloop/
+project/metals.sbt
+project/project/
+
+# editors and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
